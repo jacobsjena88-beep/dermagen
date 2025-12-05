@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DermReach InfoBuilder</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Lato"', 'sans-serif'],
+              display: ['"Montserrat"', 'sans-serif'],
+            },
+            colors: {
+              derma: {
+                bg: '#020617', // Slate 950 (Deep Cosmic)
+                card: '#FFFFFF', // Pure White for content rows
+                primary: '#14B8A6', // Teal 500 (Bright Teal)
+                primaryDark: '#0F766E', // Teal 700
+                secondary: '#F97316', // Orange 500 (Vibrant Orange)
+                accent: '#CCFBF1', // Teal 100
+                text: '#334155', // Slate 700 (For inside white cards)
+                textLight: '#F1F5F9', // Slate 100 (For dark background)
+                muted: '#94A3B8', // Slate 400
+              }
+            },
+            backgroundImage: {
+              'cosmic-gradient': 'radial-gradient(circle at 50% 0%, #115e59 0%, #020617 60%)',
+              'card-gradient': 'linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)',
+            },
+            boxShadow: {
+              'glow': '0 0 40px -10px rgba(20, 184, 166, 0.3)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0f172a; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #334155; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #14B8A6; 
+      }
+      .glass-panel {
+        background: rgba(255, 255, 255, 0.03);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.31.0",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-derma-bg bg-cosmic-gradient text-derma-text antialiased min-h-screen selection:bg-derma-primary selection:text-white">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
